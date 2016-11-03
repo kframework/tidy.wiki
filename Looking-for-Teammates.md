@@ -10,3 +10,5 @@ We are looking for 1-2 students who could join us to develop, over the next few 
 4. popular programming languages parsers and code generators. Some experience with parsing and/or the languages themselves would be helpful. We are particularly interested in R, Python, Swift, C/C++, and Java.
 
 Email cos@illinois.edu if you think you can have a go at any of the above. If you are allowed to work in the US (i.e., not on a study-only visa), we can also pay for your effort. But you're welcome to join/help regardless.
+
+Also, if you are interested in the research side of it, we are always looking for bright students to collaborate with.
